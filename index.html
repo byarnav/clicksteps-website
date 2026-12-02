@@ -1,0 +1,475 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ClickSteps: Step-by-Step Guide Maker for Safari on Mac</title>
+<meta name="description" content="Click through a task once in Safari. ClickSteps writes the step-by-step guide, with a picture for every step. No AI, no account, no screen permission. Mac.">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://clicksteps.byarnav.com/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ClickSteps">
+<meta property="og:url" content="https://clicksteps.byarnav.com/">
+<meta property="og:title" content="ClickSteps: show anyone how to do it">
+<meta property="og:description" content="Click through a task once in Safari. ClickSteps writes the step-by-step guide, with a picture for every step. No AI, no account, no screen permission. Mac.">
+<meta property="og:image" content="https://clicksteps.byarnav.com/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="ClickSteps on a Mac: a booking form in Safari, and the step-by-step guide it became.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#161617" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/assets/icon/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/assets/icon/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/assets/icon/apple-touch-icon.png">
+<link rel="stylesheet" href="/styles.css?v=2">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://clicksteps.byarnav.com/#org",
+   "name": "byArnav",
+   "email": "support@byarnav.com"
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://clicksteps.byarnav.com/#site",
+   "name": "ClickSteps",
+   "url": "https://clicksteps.byarnav.com/",
+   "publisher": {
+    "@id": "https://clicksteps.byarnav.com/#org"
+   }
+  },
+  {
+   "@type": "SoftwareApplication",
+   "@id": "https://clicksteps.byarnav.com/#app",
+   "name": "ClickSteps",
+   "alternateName": "ClickSteps: How-To Guide Maker",
+   "operatingSystem": "macOS 14 or later",
+   "applicationCategory": "BusinessApplication",
+   "description": "A Mac app with a Safari extension. Click through a task once in Safari and ClickSteps writes a step-by-step guide with a picture for every step. Rule-based step text, no AI, no account, nothing uploaded. Never needs Screen Recording or Accessibility permission. Export to PDF, Word, HTML and Markdown.",
+   "image": "https://clicksteps.byarnav.com/assets/og.png",
+   "url": "https://clicksteps.byarnav.com/",
+   "offers": {
+    "@type": "Offer",
+    "price": "19.99",
+    "priceCurrency": "USD",
+    "description": "3 full guides free, then a one-time purchase. No subscription."
+   },
+   "publisher": {
+    "@id": "https://clicksteps.byarnav.com/#org"
+   }
+  },
+  {
+   "@type": "VideoObject",
+   "@id": "https://clicksteps.byarnav.com/#film",
+   "name": "ClickSteps: do it once, for everyone",
+   "description": "A 53-second film: a booking form is clicked through once in Safari on a Mac, and ClickSteps turns it into a step-by-step guide with pictures, blacks out the password, and exports it.",
+   "thumbnailUrl": "https://clicksteps.byarnav.com/assets/film/clicksteps-film-poster.jpg",
+   "contentUrl": "https://clicksteps.byarnav.com/assets/film/clicksteps-film.mp4",
+   "uploadDate": "2026-12-01",
+   "duration": "PT53S",
+   "publisher": {
+    "@id": "https://clicksteps.byarnav.com/#org"
+   }
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://clicksteps.byarnav.com/#faq",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Which browsers does it work with?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Safari on the Mac only, with macOS 14 or later. ClickSteps records with a Safari extension, so it does not record Chrome, Firefox or other apps."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Why does it never ask for Screen Recording or Accessibility?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Because it works inside Safari. The Safari extension sees the page you click on and takes the pictures of that page, so macOS never has to ask for Screen Recording or Accessibility. Safari only asks you to allow the extension on the websites you record. This is why it also works on work Macs where those permissions are blocked."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What happens to passwords and what I type?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Password fields are blacked out in every picture. What you type is never saved: the step only says where you typed, for example “Type in Email”."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is anything uploaded?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. ClickSteps has no account, no analytics and does not use the network. Your guides stay on your Mac until you export or share them yourself. The step text is written by fixed rules, not by AI. See the privacy policy."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What is free, and what does it cost?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Your first 3 guides are full guides, with every feature. After that it is $19.99 once, paid through the Mac App Store. No subscription."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I change a guide after recording?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. Change the text, reorder, merge or delete steps, blur parts of a picture and crop it. Undo works for all of it."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Which formats can I export?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "PDF, Word (.docx), HTML and Markdown. You can also copy the whole guide as rich text and paste it into Mail, Notes, Pages or a wiki."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is there anything it cannot record?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes, in version 1.0 clicks inside embedded frames (iframes) are not recorded, for example some payment forms or embedded videos. Clicks on the rest of the page are recorded as usual."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How do I get help?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Email support@byarnav.com. A real person reads every email."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar">
+  <div class="bar-inner">
+    <a class="mark" href="/"><img src="/assets/icon/icon-128.webp" alt="" width="24" height="24"><span>ClickSteps</span></a>
+    <nav aria-label="Primary">
+      <a href="/#compare">Compare</a>
+      <a href="/#pricing">Pricing</a>
+      <a href="/#faq">FAQ</a>
+      <!-- At launch, swap this for <a class="pill" href="https://apps.apple.com/app/idXXXXXXXXXX">Get it</a> -->
+      <a class="pill" href="/#pricing">Coming soon</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+
+  <section class="hero" aria-labelledby="hero-title">
+    <p class="kicker">For Mac &middot; Works in Safari</p>
+    <h1 id="hero-title">Show anyone how to do it.</h1>
+    <p class="lead">Click through it once in Safari. ClickSteps writes the guide.</p>
+    <!-- At launch, swap the p for <a class="btn" href="https://apps.apple.com/app/idXXXXXXXXXX">Get it on the Mac App Store</a> -->
+    <div class="hero-cta">
+      <p class="soon">Coming soon to the Mac App Store</p>
+      <a class="film-btn" id="film-btn" href="#film"><svg viewBox="0 0 12 14" aria-hidden="true"><path d="M1 1.2v11.6a.6.6 0 0 0 .9.5l9.6-5.8a.6.6 0 0 0 0-1L1.9.7a.6.6 0 0 0-.9.5z"/></svg>Watch the 53-second film</a>
+    </div>
+
+    <div class="launch" id="demo">
+      <div class="demo-mac">
+      <p class="cap"><span class="cap-n" aria-hidden="true">1</span>You click in Safari</p>
+      <div class="mac" role="img" aria-label="On a MacBook, a booking form is filled in in Safari. Each click gets a red circle, and a numbered step appears beside the Mac.">
+        <img class="mac-shot" src="/assets/mac/macbook.webp" alt="" width="2000" height="1211" fetchpriority="high">
+        <div class="mac-screen" aria-hidden="true">
+          <div class="safari">
+            <div class="s-bar">
+              <span class="lights"><i></i><i></i><i></i></span>
+              <span class="s-nav">&#8249; &#8250;</span>
+              <span class="s-url">pellowmere.clinic</span>
+              <span class="ext"><svg viewBox="0 0 16 24"><path d="M1 1v18l4.6-4.2 3 7 3.4-1.5-3-6.7H15z"/></svg><b>6</b></span>
+            </div>
+            <div class="page">
+              <div class="pg-head">
+                <span class="pg-logo"><i></i>Pellowmere Clinic</span>
+                <span class="pg-links"><span>Doctors</span><span>Services</span><span>Contact</span><b>Book</b></span>
+              </div>
+              <div class="pg-card"></div>
+              <div class="pg-side">
+                <h4>Opening hours</h4>
+                <p><span>Mon – Fri</span><span>8:00 – 18:00</span></p>
+                <p><span>Saturday</span><span>9:00 – 13:00</span></p>
+                <p><span>Sunday</span><span>Closed</span></p>
+                <hr>
+                <h4>12 Linden Row</h4>
+                <div class="pg-map"></div>
+              </div>
+              <div class="pg-note"><b>First visit?</b> Bring a photo ID and arrive ten minutes early.</div>
+              <div class="pg-title">Book an appointment</div>
+
+              <span class="lb" style="left:calc(var(--p)*68);top:calc(var(--p)*130)">Full name</span>
+              <span class="lb" style="left:calc(var(--p)*344);top:calc(var(--p)*130)">Email</span>
+              <span class="fl" style="left:calc(var(--p)*68);top:calc(var(--p)*148);width:calc(var(--p)*264)"><span class="ph" data-off="1">Your name</span><span class="val typed" data-at="1">Meera Kapoor</span></span>
+              <span class="fl" style="left:calc(var(--p)*344);top:calc(var(--p)*148);width:calc(var(--p)*264)"><span class="ph" data-off="2">you@example.com</span><span class="val typed" data-at="2">meera@example.com</span></span>
+
+              <span class="lb" style="left:calc(var(--p)*68);top:calc(var(--p)*202)">Visit type</span>
+              <span class="fl" style="left:calc(var(--p)*68);top:calc(var(--p)*220);width:calc(var(--p)*540)"><span class="ph" data-off="3">Choose a visit type</span><span class="val" data-at="3">General check-up</span><span class="chev">&#8963;&#8964;</span></span>
+
+              <span class="lb" style="left:calc(var(--p)*68);top:calc(var(--p)*274);width:calc(var(--p)*540)">Date <em>December</em></span>
+              <span class="chip" style="left:calc(var(--p)*68);top:calc(var(--p)*292);width:calc(var(--p)*100);height:calc(var(--p)*50)"><small>Tue</small><big>1</big></span>
+              <span class="chip" style="left:calc(var(--p)*178);top:calc(var(--p)*292);width:calc(var(--p)*100);height:calc(var(--p)*50)"><small>Wed</small><big>2</big></span>
+              <span class="chip" style="left:calc(var(--p)*288);top:calc(var(--p)*292);width:calc(var(--p)*100);height:calc(var(--p)*50)"><small>Thu</small><big>3</big></span>
+              <span class="chip on" data-at="4" style="left:calc(var(--p)*288);top:calc(var(--p)*292);width:calc(var(--p)*100);height:calc(var(--p)*50)"><small>Thu</small><big>3</big></span>
+              <span class="chip" style="left:calc(var(--p)*398);top:calc(var(--p)*292);width:calc(var(--p)*100);height:calc(var(--p)*50)"><small>Fri</small><big>4</big></span>
+              <span class="chip" style="left:calc(var(--p)*508);top:calc(var(--p)*292);width:calc(var(--p)*100);height:calc(var(--p)*50)"><small>Mon</small><big>7</big></span>
+
+              <span class="lb" style="left:calc(var(--p)*68);top:calc(var(--p)*356)">Time</span>
+              <span class="chip" style="left:calc(var(--p)*68);top:calc(var(--p)*374);width:calc(var(--p)*127);height:calc(var(--p)*38)">9:00 AM</span>
+              <span class="chip" style="left:calc(var(--p)*205);top:calc(var(--p)*374);width:calc(var(--p)*127);height:calc(var(--p)*38)">10:30 AM</span>
+              <span class="chip" style="left:calc(var(--p)*342);top:calc(var(--p)*374);width:calc(var(--p)*127);height:calc(var(--p)*38)">2:15 PM</span>
+              <span class="chip" style="left:calc(var(--p)*479);top:calc(var(--p)*374);width:calc(var(--p)*127);height:calc(var(--p)*38)">4:00 PM</span>
+
+              <span class="lb" style="left:calc(var(--p)*68);top:calc(var(--p)*424);width:calc(var(--p)*540)">Password <em>For your patient portal</em></span>
+              <span class="fl" style="left:calc(var(--p)*68);top:calc(var(--p)*442);width:calc(var(--p)*540)"><span class="val dots typed" data-at="5">&#9679;&#9679;&#9679;&#9679;&#9679;&#9679;&#9679;&#9679;&#9679;&#9679;</span></span>
+
+              <span class="btn-book">Book appointment</span>
+
+              <span class="ring" data-at="1" style="left:calc(var(--p)*200);top:calc(var(--p)*168)"></span>
+              <span class="ring" data-at="2" style="left:calc(var(--p)*476);top:calc(var(--p)*168)"></span>
+              <span class="ring" data-at="3" style="left:calc(var(--p)*230);top:calc(var(--p)*240)"></span>
+              <span class="ring" data-at="4" style="left:calc(var(--p)*338);top:calc(var(--p)*317)"></span>
+              <span class="ring" data-at="5" style="left:calc(var(--p)*230);top:calc(var(--p)*462)"></span>
+              <span class="ring" data-at="6" style="left:calc(var(--p)*338);top:calc(var(--p)*522)"></span>
+              <svg class="pointer" viewBox="0 0 16 24"><path d="M1 1v18l4.6-4.2 3 7 3.4-1.5-3-6.7H15z"/></svg>
+            </div>
+          </div>
+        </div>
+      </div>
+      </div>
+
+      <svg class="flow" viewBox="0 0 40 24" aria-hidden="true"><path d="M2 12h34M27 4l9 8-9 8"/></svg>
+
+      <div class="demo-guide">
+      <p class="cap"><span class="cap-n" aria-hidden="true">2</span>ClickSteps writes the guide</p>
+      <div class="steps-window">
+      <ol class="steps" aria-label="The guide ClickSteps wrote">
+        <li class="step" data-at="1"><span class="num">1</span><span class="step-text">Type in <strong>Full name</strong></span><span class="thumb" aria-hidden="true"><img src="/assets/steps/thumb-1.webp" alt="" width="420" height="224"></span></li>
+        <li class="step" data-at="2"><span class="num">2</span><span class="step-text">Type in <strong>Email</strong></span><span class="thumb" aria-hidden="true"><img src="/assets/steps/thumb-2.webp" alt="" width="420" height="224"></span></li>
+        <li class="step" data-at="3"><span class="num">3</span><span class="step-text">Choose <strong>&ldquo;General check-up&rdquo;</strong> from Visit type</span><span class="thumb" aria-hidden="true"><img src="/assets/steps/thumb-3.webp" alt="" width="420" height="224"></span></li>
+        <li class="step" data-at="4"><span class="num">4</span><span class="step-text">Click <strong>Thu 3</strong></span><span class="thumb" aria-hidden="true"><img src="/assets/steps/thumb-4.webp" alt="" width="420" height="224"></span></li>
+        <li class="step" data-at="5"><span class="num">5</span><span class="step-text">Type your password in <strong>Password</strong></span><span class="thumb" aria-hidden="true"><img src="/assets/steps/thumb-5.webp" alt="" width="420" height="224"></span></li>
+        <li class="step" data-at="6"><span class="num">6</span><span class="step-text">Click <strong>Book appointment</strong></span><span class="thumb" aria-hidden="true"><img src="/assets/steps/thumb-6.webp" alt="" width="420" height="224"></span></li>
+      </ol>
+      </div>
+      <p class="count" aria-hidden="true"><b id="step-count">6</b> <span id="step-word">steps</span></p>
+      </div>
+    </div>
+    <button class="pp" id="pp" type="button" aria-label="Pause demo" hidden><svg class="i-pause" viewBox="0 0 12 14" aria-hidden="true"><rect x="1.5" y="1" width="3" height="12" rx="1"/><rect x="7.5" y="1" width="3" height="12" rx="1"/></svg><svg class="i-play" viewBox="0 0 12 14" aria-hidden="true"><path d="M1.5 1.2v11.6a.6.6 0 0 0 .9.5l9.1-5.8a.6.6 0 0 0 0-1L2.4.7a.6.6 0 0 0-.9.5z"/></svg><span>Pause</span></button>
+  </section>
+
+  <section class="band soft" id="film" aria-labelledby="film-h">
+    <h2 id="film-h">See it work. <span>In 53 seconds.</span></h2>
+    <div class="film">
+      <video controls playsinline preload="none" poster="/assets/film/clicksteps-film-poster.jpg" width="1920" height="1080" aria-label="ClickSteps film, 53 seconds, with music">
+        <source src="/assets/film/clicksteps-film.mp4" type="video/mp4">
+        <a href="/assets/film/clicksteps-film.mp4">Watch the ClickSteps film (MP4, 53 seconds)</a>
+      </video>
+    </div>
+  </section>
+
+  <section class="band" aria-labelledby="steps-h">
+    <h2 id="steps-h">Every click. <span>A step.</span></h2>
+    <p class="lead">Each step names what you clicked, in plain words, with a picture of the page.</p>
+    <div class="app" role="img" aria-label="The ClickSteps window: a guide called Book an appointment, with numbered steps and a picture for each.">
+      <div class="app-side" aria-hidden="true">
+        <span class="lights"><i></i><i></i><i></i></span>
+        <div class="app-search">Search</div>
+        <div class="guide-item on"><b>Book an appointment</b><span>Today &middot; 6 steps</span></div>
+        <div class="guide-item"><b>Submit an expense claim</b><span>Yesterday &middot; 6 steps</span></div>
+        <div class="guide-item"><b>Add a new client</b><span>28 Nov &middot; 11 steps</span></div>
+        <div class="guide-item"><b>Order lab supplies</b><span>27 Nov &middot; 7 steps</span></div>
+        <div class="guide-item"><b>Set up out-of-office</b><span>25 Nov &middot; 5 steps</span></div>
+        <div class="guide-item"><b>Publish the weekly menu</b><span>24 Nov &middot; 9 steps</span></div>
+      </div>
+      <div class="app-main" aria-hidden="true">
+        <div class="app-head"><div><h3>Book an appointment</h3><p>6 steps &middot; pellowmere.clinic</p></div><span class="export">Export</span></div>
+        <div class="gcard"><div class="gcard-top"><span class="num">1</span><span>Type in <strong>Full name</strong></span></div><img src="/assets/steps/step-1.webp" alt="" width="1840" height="1081" loading="lazy"></div>
+        <div class="gcard"><div class="gcard-top"><span class="num">2</span><span>Type in <strong>Email</strong></span></div><img src="/assets/steps/step-2.webp" alt="" width="1840" height="1081" loading="lazy"></div>
+        <div class="gcard"><div class="gcard-top"><span class="num">3</span><span>Choose <strong>&ldquo;General check-up&rdquo;</strong> from Visit type</span></div><img src="/assets/steps/step-3.webp" alt="" width="1840" height="1081" loading="lazy"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band black" aria-labelledby="perm-h">
+    <h2 id="perm-h">No screen permission. <span>Ever.</span></h2>
+    <p class="lead">It works inside Safari, so macOS never asks for Screen Recording or Accessibility. Even on locked-down work Macs.</p>
+    <div class="perms">
+      <div class="perm"><span class="perm-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="4.5" width="18" height="12" rx="2"/><path d="M8 20h8M12 16.5V20"/><circle cx="12" cy="10.5" r="2.2"/></svg></span><b>Screen Recording</b><em>Not needed</em></div>
+      <div class="perm"><span class="perm-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="4.5" r="1.8"/><path d="M5 8.5l7 1.5 7-1.5M12 10v4.5M12 14.5l-3.5 6M12 14.5l3.5 6"/></svg></span><b>Accessibility</b><em>Not needed</em></div>
+      <p class="perm perm-safari">Safari only asks you to allow the ClickSteps extension on the sites you record.</p>
+    </div>
+  </section>
+
+  <section class="band soft" aria-labelledby="pw-h">
+    <h2 id="pw-h">Passwords? <span>Blacked out.</span></h2>
+    <p class="lead">In every picture. Typed text is never saved. The step only says &ldquo;Type in Email&rdquo;.</p>
+    <div class="pw-pair">
+      <figure class="pw">
+        <figcaption>On the page</figcaption>
+        <img src="/assets/pw/before.webp" alt="The lower part of the booking form in Safari: time buttons, a Password field with ten dots in it, and the Book appointment button." width="1128" height="424" loading="lazy">
+      </figure>
+      <figure class="pw">
+        <figcaption>In your guide</figcaption>
+        <img src="/assets/pw/after.webp" alt="The same part of the form in the guide&rsquo;s step picture: the Password field is a solid black bar with a red circle where it was clicked. The time buttons and the Book appointment button are still clear." width="1128" height="424" loading="lazy">
+      </figure>
+    </div>
+    <p class="pw-note">Only the password field is covered. The rest of the page stays clear.</p>
+  </section>
+
+  <section class="band" aria-labelledby="export-h">
+    <h2 id="export-h">PDF. Word. <span>Done.</span></h2>
+    <p class="lead">Export the guide, or copy it and paste it anywhere.</p>
+    <div class="exports">
+      <img class="ex ex-word" src="/assets/export/word-page.webp" alt="Page 1 of the clinic guide exported as a Word document: the title, the first steps and their pictures." width="900" height="1264" loading="lazy">
+      <img class="ex ex-pdf" src="/assets/export/pdf-page.webp" alt="Page 1 of the clinic guide exported as a PDF: the title, the first steps and their pictures." width="900" height="1275" loading="lazy">
+    </div>
+    <ul class="files">
+      <li class="file"><span class="doc" style="--c:#e0302d" aria-hidden="true"><i></i><i></i><i></i><b>PDF</b></span>PDF</li>
+      <li class="file"><span class="doc" style="--c:#1f5fbf" aria-hidden="true"><i></i><i></i><i></i><b>DOCX</b></span>Word</li>
+      <li class="file"><span class="doc" style="--c:#e8711a" aria-hidden="true"><i></i><i></i><i></i><b>HTML</b></span>HTML</li>
+      <li class="file"><span class="doc" style="--c:#5b5b60" aria-hidden="true"><i></i><i></i><i></i><b>MD</b></span>Markdown</li>
+      <li class="file"><span class="doc clip" style="--c:#0a7cff" aria-hidden="true"><i></i><i></i><i></i><b>COPY</b></span>Copy as Rich Text</li>
+    </ul>
+  </section>
+
+  <section class="band soft compare" id="compare" aria-labelledby="compare-h">
+    <h2 id="compare-h">How ClickSteps <span>is different.</span></h2>
+    <p class="swipe">Swipe the table to see all four apps.</p>
+    <div class="table-scroll">
+      <table>
+        <caption>Compared December 2026 from each app&rsquo;s public pages. StepGrab: its Mac App Store version.</caption>
+        <thead><tr><th scope="col"><span class="skip">Feature</span></th><th scope="col" class="us">ClickSteps</th><th scope="col">StepGrab</th><th scope="col">Scribe</th><th scope="col">Tango</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Works in</th><td class="us">Safari on Mac</td><td>Any Mac app</td><td>Chrome and Edge; desktop app on paid plans</td><td>Chrome; desktop capture on Pro</td></tr>
+          <tr><th scope="row">Permissions needed</th><td class="us">No Screen Recording, no Accessibility</td><td>Screen Recording</td><td>Browser extension</td><td>Browser extension</td></tr>
+          <tr><th scope="row">Where guides are kept</th><td class="us">On your Mac</td><td>On your Mac</td><td>In your Scribe workspace</td><td>Tango cloud</td></tr>
+          <tr><th scope="row">Account needed</th><td class="us">No</td><td>No</td><td>Yes, sign up</td><td>Yes, sign in</td></tr>
+          <tr><th scope="row">AI</th><td class="us">None</td><td>Optional Apple Intelligence wording</td><td>AI-powered capture</td><td>AI content on Pro</td></tr>
+          <tr><th scope="row">Word export</th><td class="us">Yes</td><td>Not listed</td><td>Paid plans</td><td>Not listed</td></tr>
+          <tr><th scope="row">Price</th><td class="us"><strong>3 guides free, then $19.99 once</strong></td><td>15 steps a guide free; Pro $2.99/mo, $12.99/yr or $44.99 once</td><td>10 guides free; Pro $25&ndash;$35 per seat a month</td><td>5 workflows free; Pro $22&ndash;$30 per user a month</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="compare-links"><a href="/stepgrab-alternative/">vs StepGrab</a><a href="/stepwise-alternative/">vs Stepwise</a><a href="/scribe-alternative-mac/">vs Scribe</a><a href="/tango-alternative-mac/">vs Tango</a></p>
+  </section>
+
+  <section class="band" id="pricing" aria-labelledby="price-h">
+    <div class="price">
+      <div>
+        <h2 id="price-h"><span class="price-free">3 guides free. Then</span> <span class="price-big">$19.99, once.</span></h2>
+        <p class="price-line"><span class="chip-white">No subscription</span> No account. macOS&nbsp;14 or later.</p>
+        <p class="price-rival">Scribe Pro or Tango Pro for one person: $264 to $300 a year.</p>
+      </div>
+      <!-- At launch, swap the span for <a class="tag" href="https://apps.apple.com/app/idXXXXXXXXXX">Get it on the Mac App Store</a> -->
+      <span class="tag">Coming soon to the Mac App Store</span>
+    </div>
+  </section>
+
+  <section class="band soft" id="faq" aria-labelledby="faq-h">
+    <h2 id="faq-h">Questions? <span>Answers.</span></h2>
+    <div class="faq">
+    <details>
+      <summary>Which browsers does it work with?</summary>
+      <p>Safari on the Mac only, with macOS 14 or later. ClickSteps records with a Safari extension, so it does not record Chrome, Firefox or other apps.</p>
+    </details>
+    <details>
+      <summary>Why does it never ask for Screen Recording or Accessibility?</summary>
+      <p>Because it works inside Safari. The Safari extension sees the page you click on and takes the pictures of that page, so macOS never has to ask for Screen Recording or Accessibility. Safari only asks you to allow the extension on the websites you record. This is why it also works on work Macs where those permissions are blocked.</p>
+    </details>
+    <details>
+      <summary>What happens to passwords and what I type?</summary>
+      <p>Password fields are blacked out in every picture. What you type is never saved: the step only says where you typed, for example “Type in Email”.</p>
+    </details>
+    <details>
+      <summary>Is anything uploaded?</summary>
+      <p>No. ClickSteps has no account, no analytics and does not use the network. Your guides stay on your Mac until you export or share them yourself. The step text is written by fixed rules, not by AI. See the <a href="/privacy.html">privacy policy</a>.</p>
+    </details>
+    <details>
+      <summary>What is free, and what does it cost?</summary>
+      <p>Your first 3 guides are full guides, with every feature. After that it is $19.99 once, paid through the Mac App Store. No subscription.</p>
+    </details>
+    <details>
+      <summary>Can I change a guide after recording?</summary>
+      <p>Yes. Change the text, reorder, merge or delete steps, blur parts of a picture and crop it. Undo works for all of it.</p>
+    </details>
+    <details>
+      <summary>Which formats can I export?</summary>
+      <p>PDF, Word (.docx), HTML and Markdown. You can also copy the whole guide as rich text and paste it into Mail, Notes, Pages or a wiki.</p>
+    </details>
+    <details>
+      <summary>Is there anything it cannot record?</summary>
+      <p>Yes, in version 1.0 clicks inside embedded frames (iframes) are not recorded, for example some payment forms or embedded videos. Clicks on the rest of the page are recorded as usual.</p>
+    </details>
+    <details>
+      <summary>How do I get help?</summary>
+      <p>Email <a href="mailto:support@byarnav.com?subject=ClickSteps">support@byarnav.com</a>. A real person reads every email.</p>
+    </details>
+  </div>
+  </section>
+
+</main>
+<footer class="foot">
+  <div class="foot-inner">
+    <nav class="foot-cols" aria-label="Footer">
+      <div>
+        <p class="foot-h">How-to guides</p>
+        <ul>
+          <li><a href="/make-a-step-by-step-guide-on-mac/">Make a step-by-step guide on a Mac</a></li>
+          <li><a href="/write-an-sop/">Write an SOP</a></li>
+          <li><a href="/step-by-step-guide-in-word/">Step-by-step guide in Word</a></li>
+          <li><a href="/screenshot-every-step-on-mac/">Screenshot every step on a Mac</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="foot-h">Use cases</p>
+        <ul>
+          <li><a href="/it-help-desk-guides/">IT help desk guides</a></li>
+          <li><a href="/employee-onboarding-guides/">Employee onboarding guides</a></li>
+          <li><a href="/guides-for-teachers/">Guides for teachers</a></li>
+          <li><a href="/help-parents-with-websites/">Help parents with websites</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="foot-h">Compare</p>
+        <ul>
+          <li><a href="/stepgrab-alternative/">ClickSteps vs StepGrab</a></li>
+          <li><a href="/stepwise-alternative/">ClickSteps vs Stepwise</a></li>
+          <li><a href="/scribe-alternative-mac/">ClickSteps vs Scribe</a></li>
+          <li><a href="/tango-alternative-mac/">ClickSteps vs Tango</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="foot-h">ClickSteps</p>
+        <ul>
+          <li><a href="/#pricing">Pricing</a></li>
+          <li><a href="/#faq">FAQ</a></li>
+          <li><a href="/privacy.html">Privacy</a></li>
+          <li><a href="/terms.html">Terms</a></li>
+          <li><a href="mailto:support@byarnav.com">support@byarnav.com</a></li>
+        </ul>
+      </div>
+    </nav>
+    <p class="foot-line">ClickSteps for Mac &middot; &copy; 2026 byArnav &middot; No cookies, no analytics.</p>
+    <p class="foot-legal">Apple, Mac, MacBook&nbsp;Pro, Safari, macOS and Pages are trademarks of Apple&nbsp;Inc., registered in the U.S. and other countries and regions. Mac&nbsp;App&nbsp;Store is a service mark of Apple&nbsp;Inc. Microsoft, Microsoft&nbsp;Word and Microsoft&nbsp;Edge are trademarks of the Microsoft group of companies. Google Chrome is a trademark of Google&nbsp;LLC. StepGrab, Stepwise, Scribe and Tango are trademarks of their owners. ClickSteps is not affiliated with or endorsed by Apple, Microsoft, Google or any app named here.</p>
+  </div>
+</footer>
+<script src="/script.js?v=2"></script>
+</body>
+</html>

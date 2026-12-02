@@ -1,0 +1,39 @@
+# ClickSteps
+
+> ClickSteps is a Mac app with a Safari extension, by byArnav. You click through a task once in Safari, and ClickSteps writes a step-by-step guide with a picture for every step. Step text is written by fixed rules (for example "Click **Book appointment**", "Type in Email"), with no AI. There is no account and nothing is uploaded. It never needs the macOS Screen Recording or Accessibility permission. Price: 3 full guides free, then $19.99 USD once, through the Mac App Store. Requires macOS 14 or later. Status (December 2026): coming soon to the Mac App Store, not yet available.
+
+## Key facts
+
+- Where it works: Safari on the Mac only (macOS 14 or later). It does not record other browsers or desktop apps.
+- Permissions: never needs Screen Recording or Accessibility, because it works inside Safari. Safari asks the user to allow the extension on the websites they record. This is why it works on managed work Macs that block those permissions.
+- Privacy: no account, no analytics, no network use. Guides stay on the Mac until the user exports or shares them.
+- Passwords and typing: password fields are blacked out in every picture. Typed text is never saved; the step only says where the user typed, such as "Type in Email".
+- Step text: rule-based, no AI. Examples: "Click **Book appointment**", "Type in **Email**", "Choose "General check-up" from Visit type".
+- Editing after recording: change the text, reorder, merge or delete steps, blur parts of a picture, crop, undo.
+- Export: PDF, Word (.docx), HTML, Markdown, and Copy as Rich Text.
+- Price: 3 full guides free, then $19.99 USD once. No subscription.
+- Known limit in version 1.0: clicks inside embedded frames (iframes) are not recorded.
+- Website: no cookies, no analytics, no third-party scripts.
+
+## Pages
+
+- [Home](https://clicksteps.byarnav.com/): what it does, a live demo, the 53-second film, comparison table, price, FAQ
+- [ClickSteps vs StepGrab](https://clicksteps.byarnav.com/stepgrab-alternative/): honest comparison, including when StepGrab is the better pick
+- [ClickSteps vs Stepwise](https://clicksteps.byarnav.com/stepwise-alternative/): honest comparison, including when Stepwise is the better pick
+- [ClickSteps vs Scribe](https://clicksteps.byarnav.com/scribe-alternative-mac/): Safari and local files vs Chrome/Edge and a shared workspace
+- [ClickSteps vs Tango](https://clicksteps.byarnav.com/tango-alternative-mac/): Safari and local files vs Chrome and Tango cloud
+- [How to make a step-by-step guide on a Mac](https://clicksteps.byarnav.com/make-a-step-by-step-guide-on-mac/): with built-in macOS tools, or with ClickSteps
+- [How to write an SOP](https://clicksteps.byarnav.com/write-an-sop/): the 7 parts, a template, rules for clear steps
+- [How to make a step-by-step guide in Word](https://clicksteps.byarnav.com/step-by-step-guide-in-word/): numbered steps and screenshots that stay in place
+- [How to screenshot every step on a Mac](https://clicksteps.byarnav.com/screenshot-every-step-on-mac/): shortcuts and settings for a series
+- [IT help desk guides](https://clicksteps.byarnav.com/it-help-desk-guides/): which guides to write first, and making them on locked-down Macs
+- [Employee onboarding guides](https://clicksteps.byarnav.com/employee-onboarding-guides/): a week-one checklist and one guide per task
+- [Guides for teachers](https://clicksteps.byarnav.com/guides-for-teachers/): guides for students and parents, without student data
+- [Help parents with websites](https://clicksteps.byarnav.com/help-parents-with-websites/): printed guides parents can follow alone
+- [Privacy policy](https://clicksteps.byarnav.com/privacy.html)
+- [Terms of use](https://clicksteps.byarnav.com/terms.html)
+
+## Contact
+
+- Email: support@byarnav.com
+- Publisher: byArnav
