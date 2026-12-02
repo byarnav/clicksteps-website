@@ -238,7 +238,6 @@ thead .us { color: var(--blue); border-radius: 10px 10px 0 0; }
 .price p { color: rgb(255 255 255 / .9); font-size: 19px; }
 .price-line { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; margin-top: 18px; }
 .chip-white { padding: 5px 14px; border-radius: 99px; background: #fff; color: var(--brand); font-size: 16px; font-weight: 600; }
-.price .price-rival { margin-top: 10px; color: rgb(255 255 255 / .8); font-size: 15px; }
 .price .tag { padding: 10px 20px; border-radius: 99px; background: rgb(255 255 255 / .16); color: #fff; font-size: 16px; white-space: nowrap; }
 
 /* FAQ */
